@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Budget Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>💰 Budget Tracker</h1>
+    
+    <!-- Balance -->
+    <div class="balance-card">
+      <h2>Balance: <span id="balance">0</span> PKR</h2>
+    </div>
+
+    <!-- Summary -->
+    <div class="summary">
+      <div class="income">
+        <h3>Income</h3>
+        <p id="income">0</p>
+      </div>
+      <div class="expense">
+        <h3>Expense</h3>
+        <p id="expense">0</p>
+      </div>
+    </div>
+
+    <!-- Form -->
+    <form id="form">
+      <input type="text" id="desc" placeholder="Enter description" required>
+      <input type="number" id="amount" placeholder="Enter amount" required>
+      <select id="category" required>
+        <option value="">Select category</option>
+        <option value="income">Income</option>
+        <option value="food">Food</option>
+        <option value="bills">Bills</option>
+        <option value="shopping">Shopping</option>
+        <option value="other">Other</option>
+      </select>
+      <button type="submit">Add</button>
+    </form>
+
+    <!-- Transaction List -->
+    <ul id="list" class="list"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
